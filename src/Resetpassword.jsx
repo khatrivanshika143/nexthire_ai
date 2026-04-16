@@ -1,7 +1,7 @@
 import React, { useState } from "react";
-//import { useNavigate } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
 
-function Forgotpassword() {
+function Resetpassword() {
 
   const navigate = useNavigate();
 
@@ -356,4 +356,14 @@ padding:30px;
   );
 }
 
-export default Forgotpassword;
+export default Resetpassword;
+
+
+
+
+
+
+
+
+
+

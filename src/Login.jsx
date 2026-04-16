@@ -1684,7 +1684,7 @@ function Login() {
             <span
               style={{ cursor: "pointer" }}
               onClick={() =>
-                navigate("/forgot-password")
+                navigate("/reset-password")
               }
             >
 
